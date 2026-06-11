@@ -1,19 +1,55 @@
-# Screenshot Auditor
+# SnapAuditor
 
-Upload a landing page screenshot and get a concise AI conversion audit.
+SnapAuditor is an AI-powered interface intelligence tool that analyzes website, landing page, mobile, and application screenshots to identify conversion friction, attention flow issues, cognitive overload, and behavioral UX patterns.
 
-## Local
+Simply upload a screenshot and receive a structured audit with actionable recommendations to improve user experience and conversion performance.
+
+## Features
+
+* Upload website or app screenshots
+* AI-powered behavioral analysis
+* Attention flow evaluation
+* Conversion friction detection
+* Cognitive load assessment
+* CTA and visual hierarchy scoring
+* Actionable recommendations
+
+## Tech Stack
+
+* Next.js
+* TypeScript
+* Tailwind CSS
+* OpenAI API
+* Vercel
+
+## Local Development
 
 ```bash
 npm install
 OPENAI_API_KEY=your_key npm run dev
 ```
 
-Then open `http://localhost:3000`.
+Open:
 
-## Deploy
+```
+http://localhost:3000
+```
 
-Set `OPENAI_API_KEY` in Vercel project environment variables, then deploy.
+## Deployment
 
-Optional: set `OPENAI_MODEL`; defaults to `gpt-4.1-mini`.
-Optional: set `AUDIT_SYSTEM_PROMPT` privately in Vercel/local env to customize audit behavior.
+Configure the following environment variable before deployment:
+
+```
+OPENAI_API_KEY=your_key
+```
+
+Optional:
+
+* `OPENAI_MODEL`
+* `AUDIT_SYSTEM_PROMPT`
+
+## Status
+
+This project is an actively evolving AI-powered interface auditing tool focused on behavioral analysis and conversion optimization.
+
+Feedback, suggestions, and contributions are welcome.
